@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как это работает — Ломбард «Ракета»</title>
+<meta name="description" content="Четыре шага до денег: визит, оценка, договор, выдача. Какие документы нужны и что происходит с изделием до выкупа.">
+<meta name="theme-color" content="#faf6f1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Как это работает — Ломбард «Ракета»">
+<meta property="og:description" content="Четыре шага до денег: визит, оценка, договор, выдача. Какие документы нужны и что происходит с изделием до выкупа.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='8' fill='%23c0492f'/%3E%3Cpath d='M24 9c4.4 3.8 6.6 8.6 6.6 13.9 0 2.5-.6 4.9-1.6 7.1H19c-1-2.2-1.6-4.6-1.6-7.1C17.4 17.6 19.6 12.8 24 9Z' fill='%23faf6f1'/%3E%3Ccircle cx='24' cy='20.5' r='2.4' fill='%23c0492f'/%3E%3Cpath d='M17.8 26.8 12 31.6l1.2-6.2M30.2 26.8l5.8 4.8-1.2-6.2' fill='none' stroke='%23faf6f1' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpath d='M21.7 33.4 24 38.5l2.3-5.1' fill='none' stroke='%23faf6f1' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/preview.css">
+</head>
+<body>
+
+<header class="site-head" id="siteHead">
+  <div class="topline">
+    <div class="container topline__in">
+      <span class="topline__item"><span class="topline__dot"></span> Ломбард «Ракета» · Москва</span>
+      <span class="topline__item topline__item--place">Тверская, 18 · ежедневно 09:00—21:00</span>
+      <a class="topline__phone" href="tel:+74951234545">+7 495 123-45-45</a>
+    </div>
+  </div>
+  <div class="headbar">
+    <div class="container headbar__in">
+      <a class="brand" href="index.html" aria-label="Ломбард Ракета — на главную">
+        <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+<circle cx="24" cy="24" r="23" stroke="currentColor" stroke-width="1" opacity=".45"/>
+<path d="M24 9c4.4 3.8 6.6 8.6 6.6 13.9 0 2.5-.6 4.9-1.6 7.1H19c-1-2.2-1.6-4.6-1.6-7.1C17.4 17.6 19.6 12.8 24 9Z" fill="currentColor"/>
+<circle cx="24" cy="20.5" r="2.4" fill="#faf6f1"/>
+<path d="M17.8 26.8 12 31.6l1.2-6.2M30.2 26.8l5.8 4.8-1.2-6.2" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M21.7 33.4 24 38.5l2.3-5.1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+</svg>
+        <span class="brand__text"><span class="brand__name">РАКЕТА</span><span class="brand__sub">Ломбард</span></span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация"><a class="nav__link" href="uslugi.html">Что принимаем</a><a class="nav__link" href="tarify.html">Тарифы</a><a class="nav__link is-active" href="kak-eto-rabotaet.html" aria-current="page">Как это работает</a><a class="nav__link" href="o-lombarde.html">О ломбарде</a><a class="nav__link" href="voprosy.html">Вопросы</a><a class="nav__link" href="kontakty.html">Контакты</a></nav>
+      <div class="headbar__actions">
+        <a class="btn btn--primary" href="tarify.html#calc">Оценить залог <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="drawer"><span></span></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__top">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+<circle cx="24" cy="24" r="23" stroke="currentColor" stroke-width="1" opacity=".45"/>
+<path d="M24 9c4.4 3.8 6.6 8.6 6.6 13.9 0 2.5-.6 4.9-1.6 7.1H19c-1-2.2-1.6-4.6-1.6-7.1C17.4 17.6 19.6 12.8 24 9Z" fill="currentColor"/>
+<circle cx="24" cy="20.5" r="2.4" fill="#faf6f1"/>
+<path d="M17.8 26.8 12 31.6l1.2-6.2M30.2 26.8l5.8 4.8-1.2-6.2" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M21.7 33.4 24 38.5l2.3-5.1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+</svg>
+      <span class="brand__text"><span class="brand__name">РАКЕТА</span><span class="brand__sub">Ломбард</span></span>
+    </a>
+    <button class="drawer__close" id="drawerClose" aria-label="Закрыть меню">×</button>
+  </div>
+  <nav class="drawer__nav" aria-label="Мобильная навигация">
+    <a href="uslugi.html">Что принимаем</a><a href="tarify.html">Тарифы</a><a href="kak-eto-rabotaet.html" aria-current="page">Как это работает</a><a href="o-lombarde.html">О ломбарде</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a>
+  </nav>
+  <div class="drawer__foot">
+    <p class="drawer__meta">Тверская, 18 · ежедневно 09:00—21:00</p>
+    <a class="drawer__phone" href="tel:+74951234545">+7 495 123-45-45</a>
+    <a class="btn btn--primary" href="tel:+74951234545">Позвонить <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a><span class="crumbs__sep"></span><span aria-current="page">Как это работает</span>
+    </nav>
+    <div class="page-hero__grid">
+      <div>
+        <p class="eyebrow" data-reveal>03 — Порядок</p>
+        <h1 data-reveal style="--d:.06s">Как это работает</h1>
+        <p class="lead" data-reveal style="--d:.1s">Один визит, четыре шага и 15–20 минут. Записываться заранее не нужно — приходите в удобное время.</p>
+      </div>
+      <div class="page-hero__meta" data-reveal style="--d:.14s"><div><span>Визит</span><b>15–20 минут</b></div><div><span>Документ</span><b>паспорт РФ</b></div><div><span>Выдача</span><b>сразу</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+    <div>
+      <p class="eyebrow" data-reveal>01 — Шаги</p>
+      <h2 data-reveal style="--d:.06s">От двери до денег</h2>
+    </div>
+    <p class="lead" data-reveal style="--d:.1s">Все действия происходят в одном кабинете. Никуда ехать и ничего досылать не нужно.</p>
+  </div>
+    <div class="timeline">
+      <div class="tl-item" data-reveal>
+            <span class="tl-item__n">01</span>
+            <div><h3>Визит</h3><p>Приходите в офис с изделием и паспортом. Администратор принимает вещь, оформляет заявку и передаёт эксперту.</p></div>
+            <span class="tl-item__time">5 минут</span>
+          </div><div class="tl-item" data-reveal style="--d:0.06s">
+            <span class="tl-item__n">02</span>
+            <div><h3>Оценка</h3><p>Эксперт проверяет пробу, массу и состояние при вас. Для часов и техники — подлинность и комплектность.</p></div>
+            <span class="tl-item__time">10 минут</span>
+          </div><div class="tl-item" data-reveal style="--d:0.12s">
+            <span class="tl-item__n">03</span>
+            <div><h3>Договор</h3><p>Согласуем сумму, срок и ставку. Подписываем залоговый билет — один экземпляр остаётся у вас.</p></div>
+            <span class="tl-item__time">5 минут</span>
+          </div><div class="tl-item" data-reveal style="--d:0.18s">
+            <span class="tl-item__n">04</span>
+            <div><h3>Выдача</h3><p>Деньги наличными в офисе или переводом на карту. Изделие уезжает в сейф и страхуется.</p></div>
+            <span class="tl-item__time">сразу</span>
+          </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="container">
+    <div class="section-head">
+    <div>
+      <p class="eyebrow" data-reveal>02 — Документы</p>
+      <h2 data-reveal style="--d:.06s">Что взять с собой</h2>
+    </div>
+    <p class="lead" data-reveal style="--d:.1s">Список короткий: паспорт и сама вещь. Всё остальное — по желанию, но может повысить оценку.</p>
+  </div>
+    <div class="doc-grid">
+      <div class="doc-col" data-reveal>
+        <h3>Нужно</h3>
+        <ul class="check-list">
+          <li>Паспорт гражданина РФ</li>
+          <li>Изделие, которое закладываете</li>
+          <li>Для техники — зарядное устройство, если есть</li>
+          <li>Для часов — коробка и документы, если сохранились</li>
+        </ul>
+      </div>
+      <div class="doc-col" data-reveal style="--d:.06s">
+        <h3>Не нужно</h3>
+        <ul class="check-list">
+          <li>Справка о доходах</li>
+          <li>Поручители</li>
+          <li>Второй документ</li>
+          <li>Оценка из другого ломбарда</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="storage">
+  <div class="container">
+    <div class="section-head">
+    <div>
+      <p class="eyebrow" data-reveal>03 — Хранение</p>
+      <h2 data-reveal style="--d:.06s">Что происходит с изделием</h2>
+    </div>
+    <p class="lead" data-reveal style="--d:.1s">Вещь не лежит в витрине и не уходит третьим лицам. До выкупа она остаётся в сейфе и под страховкой.</p>
+  </div>
+    <div class="notes">
+      <div class="note" data-reveal>
+        <span class="note__n">01</span>
+        <h3>Сейф</h3>
+        <p>Изделие хранится в сейфе офиса. Доступ к ячейке есть только у сотрудников, отвечающих за хранение.</p>
+      </div>
+      <div class="note" data-reveal style="--d:.06s">
+        <span class="note__n">02</span>
+        <h3>Страхование</h3>
+        <p>Залоговая стоимость застрахована на весь срок договора. При утрате ломбард отвечает по закону.</p>
+      </div>
+      <div class="note" data-reveal style="--d:.12s">
+        <span class="note__n">03</span>
+        <h3>Выкуп</h3>
+        <p>Возвращаем изделие в день выкупа после оплаты суммы займа и процентов. Без очередей и «подготовки».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container faq">
+    <div>
+      <p class="eyebrow" data-reveal>04 — Вопросы</p>
+      <h2 data-reveal style="--d:.06s">Что уточняют в офисе</h2>
+    </div>
+    <div class="faq__list"><details class="faq__item">
+        <summary>Можно ли продлить срок займа?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__answer">Да. Продление оформляется до окончания срока договора: проценты сохраняются, изделие остаётся в сейфе. Количество продлений не ограничено.</div>
+      </details><details class="faq__item">
+        <summary>Можно ли выкупить изделие раньше?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__answer">Да, в любой день. Проценты считаются за фактические дни, комиссия за досрочный выкуп не берётся.</div>
+      </details><details class="faq__item">
+        <summary>Что будет, если я не выкуплю вещь вовремя?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__answer">После срока и льготного месяца ломбард вправе реализовать невыкупленную вещь. Мы напоминаем о дате заранее и предлагаем продление.</div>
+      </details></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <div>
+      <h2 data-reveal>Принесите изделие — <em>оценим бесплатно</em></h2>
+      <p class="cta__lead" data-reveal style="--d:.06s">Оценка занимает 10–15 минут и ни к чему не обязывает. Если условия не подойдут, вы просто заберёте вещь.</p>
+      <div class="cta__actions" data-reveal style="--d:.12s">
+        <a class="btn btn--cream" href="tel:+74951234545">Позвонить и записаться <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn--light" href="tarify.html">Тарифы</a>
+      </div>
+    </div>
+
+    <div class="cta__card" data-reveal style="--d:.1s">
+      <p class="mono">Офис на Тверской</p>
+      <a class="cta__phone" href="tel:+74951234545">+7 495 123-45-45</a>
+      <div class="cta__row"><span>Ежедневно, без выходных</span><span>09:00—21:00</span></div>
+      <div class="cta__row"><span>Москва, Тверская, 18</span><span>2 мин от метро</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+<circle cx="24" cy="24" r="23" stroke="currentColor" stroke-width="1" opacity=".45"/>
+<path d="M24 9c4.4 3.8 6.6 8.6 6.6 13.9 0 2.5-.6 4.9-1.6 7.1H19c-1-2.2-1.6-4.6-1.6-7.1C17.4 17.6 19.6 12.8 24 9Z" fill="currentColor"/>
+<circle cx="24" cy="20.5" r="2.4" fill="#17110f"/>
+<path d="M17.8 26.8 12 31.6l1.2-6.2M30.2 26.8l5.8 4.8-1.2-6.2" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M21.7 33.4 24 38.5l2.3-5.1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+</svg>
+          <span class="brand__text"><span class="brand__name">РАКЕТА</span><span class="brand__sub">Ломбард</span></span>
+        </a>
+        <p>Займы под залог ценных вещей с прозрачными условиями и собственной экспертизой. Оцениваем честно — выдаём сразу.</p>
+      </div>
+
+      <div>
+        <p class="foot__title">Разделы</p>
+        <ul class="foot__list">
+          <li><a href="uslugi.html">Что принимаем</a></li><li><a href="tarify.html">Тарифы</a></li><li><a href="kak-eto-rabotaet.html">Как это работает</a></li><li><a href="o-lombarde.html">О ломбарде</a></li><li><a href="voprosy.html">Вопросы</a></li><li><a href="kontakty.html">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="foot__title">Документы</p>
+        <ul class="foot__list">
+          <li><a href="o-lombarde.html#documents">Договор займа</a></li>
+          <li><a href="o-lombarde.html#documents">Залоговый билет</a></li>
+          <li><a href="kak-eto-rabotaet.html#storage">Условия хранения</a></li>
+          <li><a href="o-lombarde.html#privacy">Конфиденциальность</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="foot__title">Контакты</p>
+        <ul class="foot__list foot__list--plain">
+          <li>Москва, Тверская, 18</li>
+          <li><a href="tel:+74951234545">+7 495 123-45-45</a></li>
+          <li>Ежедневно 09:00—21:00</li>
+          <li><a href="mailto:office@raketa-lombard.ru">office@raketa-lombard.ru</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot__bottom">
+      <span>© 2026 Ломбард «Ракета»</span>
+      <p>Деятельность ломбарда осуществляется в соответствии с Федеральным законом № 196-ФЗ «О ломбардах». Ставки указаны в процентах в день. Информация на сайте не является публичной офертой.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/lux.js"></script>
+</body>
+</html>
