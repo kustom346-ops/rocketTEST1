@@ -273,7 +273,7 @@ html.intro-pending .intro { display: flex; position: fixed; inset: 0; background
 (function () {
   try {
     var seen = false;
-    try { seen = localStorage.getItem("lux_intro_v1") === "1"; } catch (e) {}
+    try { seen = sessionStorage.getItem("lux_intro_seen") === "1"; } catch (e) {}
     if (seen || location.hash) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     document.documentElement.classList.add("intro-pending");

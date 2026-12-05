@@ -347,7 +347,7 @@
     var intro = document.getElementById("intro");
     if (!intro) return;
 
-    var KEY = "lux_intro_v1";
+    var KEY = "lux_intro_seen";
     var doc = document.documentElement;
     var stage = intro.querySelector("[data-orbit]");
     var closed = false;
@@ -358,7 +358,7 @@
       intro.classList.add("is-out");
       doc.classList.remove("intro-pending");
       try {
-        localStorage.setItem(KEY, "1");
+        sessionStorage.setItem(KEY, "1");
       } catch (e) {}
       window.setTimeout(function () {
         if (stage && stage.__orbit) stage.__orbit.stop();
