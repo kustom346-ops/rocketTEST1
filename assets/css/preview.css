@@ -2354,3 +2354,26 @@ details[open] .faq__icon::after {
   }
 }
 
+/* hero media: orbit panel + appraisal slip */
+
+.hero__media {
+  padding-bottom: 0;
+}
+
+.hero__media .cert {
+  position: relative;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  margin: -0.35rem 0 0 -2.25rem;
+  width: min(330px, 88%);
+  transform: rotate(-0.9deg);
+}
+
+@media (max-width: 620px) {
+  .hero__media .cert {
+    width: 100%;
+    margin: 1.5rem 0 0;
+    transform: none;
+  }
+}

@@ -1,0 +1,443 @@
+/* ============================================================
+   ORBIT SCENE — cartoon steel rocket around a glossy orange ball
+   ============================================================ */
+
+.orbit-panel {
+  position: relative;
+  padding: 10px;
+  background:
+    linear-gradient(158deg, #4a5661 0%, #2b353e 26%, #182027 58%, #0a0e12 100%);
+  border: 1px solid rgba(232, 110, 50, 0.32);
+  box-shadow:
+    0 54px 96px -54px rgba(10, 6, 4, 0.92),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  isolation: isolate;
+}
+
+.orbit-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    92deg,
+    rgba(255, 255, 255, 0.06) 0 1px,
+    rgba(0, 0, 0, 0.06) 1px 3px
+  );
+  opacity: 0.5;
+}
+
+.orbit-panel .tick {
+  z-index: 7;
+}
+
+.orbit-panel__bar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 12px;
+  padding: 0 2px;
+  font-family: var(--mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(228, 238, 246, 0.52);
+}
+
+.orbit-panel__bar::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  right: -10px;
+  top: -6px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 110, 30, 0) 0%,
+    rgba(255, 132, 44, 0.85) 18%,
+    rgba(255, 208, 160, 1) 50%,
+    rgba(255, 132, 44, 0.85) 82%,
+    rgba(255, 110, 30, 0) 100%
+  );
+  box-shadow:
+    0 0 12px rgba(255, 110, 30, 0.55),
+    0 0 34px rgba(255, 110, 30, 0.26);
+}
+
+.orbit-panel__bar b {
+  font-weight: 500;
+  color: rgba(255, 158, 96, 0.9);
+  letter-spacing: 0.16em;
+}
+
+/* scene */
+
+.orbit {
+  position: relative;
+  z-index: 1;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background:
+    radial-gradient(112% 82% at 18% 0%, rgba(158, 180, 198, 0.18), transparent 62%),
+    radial-gradient(circle at 50% 54%, #232c35 0%, #141b21 52%, #080b0e 100%);
+}
+
+.orbit__scene {
+  position: absolute;
+  inset: 0;
+}
+
+.orbit__scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: repeating-linear-gradient(
+    91deg,
+    rgba(255, 255, 255, 0.03) 0 1px,
+    transparent 1px 4px
+  );
+}
+
+.orbit__scene::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at 50% 46%,
+    transparent 44%,
+    rgba(0, 0, 0, 0.52) 100%
+  );
+}
+
+.orbit__glow {
+  position: absolute;
+  left: 50%;
+  top: 53.75%;
+  width: 82%;
+  aspect-ratio: 1 / 1;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  background: radial-gradient(
+    circle,
+    rgba(240, 100, 26, 0.4) 0%,
+    rgba(240, 100, 26, 0.13) 38%,
+    transparent 66%
+  );
+  filter: blur(10px);
+}
+
+.orbit__ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.orbit__ring path {
+  fill: none;
+  stroke-linecap: round;
+}
+
+.orbit__ring--back {
+  z-index: 1;
+}
+
+.orbit__ring--back path {
+  stroke: rgba(184, 203, 219, 0.24);
+  stroke-width: 1.4;
+}
+
+.orbit__ring--front {
+  z-index: 4;
+}
+
+.orbit__ring--front path {
+  stroke: rgba(224, 237, 247, 0.7);
+  stroke-width: 1.5;
+  filter: drop-shadow(0 0 6px rgba(255, 140, 60, 0.4));
+}
+
+/* sphere */
+
+.orbit__sphere {
+  position: absolute;
+  left: 50%;
+  top: 53.75%;
+  width: 46%;
+  aspect-ratio: 1 / 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  z-index: 3;
+  background:
+    radial-gradient(
+      ellipse 15% 9% at 29% 19%,
+      rgba(255, 255, 255, 0.98) 0%,
+      rgba(255, 255, 255, 0.55) 38%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    radial-gradient(
+      circle at 30% 24%,
+      #ffe0bd 0%,
+      #ffa552 13%,
+      #f5661a 37%,
+      #c8410c 72%,
+      #86300f 100%
+    );
+  box-shadow:
+    inset -12px -18px 44px rgba(58, 8, 0, 0.6),
+    inset 10px 14px 38px rgba(255, 184, 138, 0.16),
+    inset 0 0 0 1px rgba(255, 168, 108, 0.22),
+    0 26px 54px -16px rgba(0, 0, 0, 0.82),
+    0 0 110px rgba(240, 100, 26, 0.26);
+}
+
+.orbit__sphere::before {
+  content: "";
+  position: absolute;
+  left: 24%;
+  top: 15%;
+  width: 13%;
+  height: 8%;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  filter: blur(1.4px);
+  transform: rotate(-30deg);
+}
+
+.orbit__sphere::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(
+      ellipse 54% 20% at 50% 99%,
+      rgba(255, 154, 84, 0.26) 0%,
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 26% 11% at 67% 84%,
+      rgba(214, 232, 247, 0.13) 0%,
+      transparent 72%
+    );
+  mix-blend-mode: screen;
+}
+
+/* rocket */
+
+.orbit__rocket {
+  position: absolute;
+  left: 50%;
+  top: 53.75%;
+  width: 26%;
+  transform: translate(-50%, -50%);
+  transform-origin: 50% 50%;
+  z-index: 5;
+  opacity: 0;
+  will-change: transform;
+  filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.5));
+}
+
+.orbit__rocket svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.orbit__rocket .flame {
+  transform-box: fill-box;
+  transform-origin: 100% 50%;
+  animation: lux-flame 0.18s ease-in-out infinite alternate;
+}
+
+@keyframes lux-flame {
+  from {
+    transform: scaleX(0.84) scaleY(0.9);
+    opacity: 0.85;
+  }
+  to {
+    transform: scaleX(1.14) scaleY(1.08);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit__rocket .flame {
+    animation: none;
+  }
+}
+
+/* ============================================================
+   INTRO — full-screen animation for first visit
+   ============================================================ */
+
+html.intro-pending,
+html.intro-pending body {
+  overflow: hidden;
+  height: 100%;
+}
+
+.intro {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.6rem, 2.4vh, 1.6rem);
+  padding: 4vmin;
+  background:
+    radial-gradient(70% 62% at 50% 36%, #2e3a44 0%, #171e24 48%, #06090c 100%);
+  opacity: 1;
+  transition:
+    opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html.intro-pending .intro,
+.intro.is-out {
+  display: flex;
+}
+
+.intro.is-out {
+  opacity: 0;
+  transform: translateY(-2vh);
+  pointer-events: none;
+}
+
+.intro__stage {
+  width: min(68vmin, 580px);
+  aspect-ratio: 1 / 1;
+  animation: intro-stage-in 1.15s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.intro__stage .orbit {
+  width: 100%;
+  height: 100%;
+  background: none;
+}
+
+.intro__stage .orbit__scene::before,
+.intro__stage .orbit__scene::after {
+  display: none;
+}
+
+.intro__brand {
+  text-align: center;
+  animation: intro-fade 0.9s 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.intro__word {
+  display: block;
+  font-family: var(--display);
+  font-size: clamp(1.9rem, 5vmin, 3rem);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  text-transform: uppercase;
+  color: #f8f1e7;
+}
+
+.intro__sub {
+  display: block;
+  margin-top: 0.55rem;
+  font-family: var(--mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.34em;
+  text-indent: 0.34em;
+  text-transform: uppercase;
+  color: rgba(248, 241, 231, 0.42);
+}
+
+.intro__line {
+  display: block;
+  position: relative;
+  width: min(210px, 38vmin);
+  height: 1px;
+  margin-top: 1.5rem;
+  overflow: hidden;
+  background: rgba(248, 241, 231, 0.14);
+}
+
+.intro__line i {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, #ff6a1f, #ffd2a6);
+  box-shadow: 0 0 12px rgba(255, 106, 31, 0.6);
+  animation: intro-line 3s linear both;
+}
+
+.intro__hint {
+  position: absolute;
+  bottom: max(2.4vh, 1.2rem);
+  font-family: var(--mono);
+  font-size: 0.52rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(248, 241, 231, 0.3);
+  animation: intro-fade 1s 0.9s both;
+}
+
+@keyframes intro-stage-in {
+  from {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes intro-fade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes intro-line {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 620px) {
+  .orbit-panel {
+    padding: 8px;
+  }
+
+  .orbit-panel__bar {
+    margin-top: 10px;
+    font-size: 0.5rem;
+    letter-spacing: 0.16em;
+  }
+
+  .orbit-panel__bar::before {
+    left: -8px;
+    right: -8px;
+  }
+
+  .intro__stage {
+    width: min(86vmin, 480px);
+  }
+}

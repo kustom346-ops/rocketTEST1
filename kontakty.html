@@ -15,8 +15,101 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/tokens.css">
 <link rel="stylesheet" href="assets/css/preview.css">
+<link rel="stylesheet" href="assets/css/orbit.css">
+<style>
+html.intro-pending,
+html.intro-pending body { overflow: hidden; height: 100%; background: #0b1014; }
+html.intro-pending body > :not(.intro) { visibility: hidden; }
+html.intro-pending .intro { display: flex; position: fixed; inset: 0; background: #0b1014; }
+</style>
+<script>
+(function () {
+  try {
+    var seen = false;
+    try { seen = localStorage.getItem("lux_intro_v1") === "1"; } catch (e) {}
+    if (seen || location.hash) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.documentElement.classList.add("intro-pending");
+  } catch (e) {}
+})();
+</script>
 </head>
 <body>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__stage">
+    <div class="orbit" data-orbit data-speed="3000">
+      <div class="orbit__scene">
+        <span class="orbit__glow"></span>
+        <svg class="orbit__ring orbit__ring--back" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+          <g transform="translate(200 215) rotate(-14)">
+            <path d="M -168 0 A 168 76 0 0 1 168 0"/>
+          </g>
+        </svg>
+        <div class="orbit__sphere"></div>
+        <svg class="orbit__ring orbit__ring--front" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+          <g transform="translate(200 215) rotate(-14)">
+            <path d="M -168 0 A 168 76 0 0 0 168 0"/>
+          </g>
+        </svg>
+        <div class="orbit__rocket"><svg viewBox="0 0 150 80" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="rk-body-intro" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#fbfdff"/>
+                    <stop offset=".42" stop-color="#dfe8ef"/>
+                    <stop offset=".72" stop-color="#aab8c4"/>
+                    <stop offset="1" stop-color="#6f7d89"/>
+                  </linearGradient>
+                  <linearGradient id="rk-nose-intro" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#ffa863"/>
+                    <stop offset=".5" stop-color="#ef6321"/>
+                    <stop offset="1" stop-color="#b63a07"/>
+                  </linearGradient>
+                  <linearGradient id="rk-fin-intro" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#e85c22"/>
+                    <stop offset="1" stop-color="#a5340a"/>
+                  </linearGradient>
+                  <radialGradient id="rk-glass-intro" cx=".35" cy=".3" r=".8">
+                    <stop offset="0" stop-color="#eaf9ff"/>
+                    <stop offset=".55" stop-color="#9fd4f0"/>
+                    <stop offset="1" stop-color="#4f8fb5"/>
+                  </radialGradient>
+                  <linearGradient id="rk-flame-intro" x1="1" y1="0" x2="0" y2="0">
+                    <stop offset="0" stop-color="#fff6dc"/>
+                    <stop offset=".3" stop-color="#ffcf72"/>
+                    <stop offset=".65" stop-color="#ff8a1f"/>
+                    <stop offset="1" stop-color="#ff5c00" stop-opacity="0"/>
+                  </linearGradient>
+                  <radialGradient id="rk-glow-intro">
+                    <stop offset="0" stop-color="#ff8a2b" stop-opacity=".75"/>
+                    <stop offset="1" stop-color="#ff8a2b" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="16" cy="40" r="15" fill="url(#rk-glow-intro)"/>
+                <g class="flame">
+                  <path d="M 26 33 C 15 28 4 32 1 40 C 4 48 15 52 26 47 Z" fill="url(#rk-flame-intro)"/>
+                  <path d="M 24 36.5 C 16 34 9 37 6.5 40 C 9 43 16 46 24 43.5 Z" fill="#ffe0a8"/>
+                  <circle cx="11" cy="40" r="2.6" fill="#fffaf0"/>
+                </g>
+                <rect x="24" y="30" width="19" height="20" rx="6" fill="#33404c"/>
+                <path d="M 50 24 L 28 9 C 23.5 6.5 20.5 10.5 23 15 L 36 27 Z" fill="url(#rk-fin-intro)"/>
+                <path d="M 50 56 L 28 71 C 23.5 73.5 20.5 69.5 23 65 L 36 53 Z" fill="url(#rk-fin-intro)"/>
+                <rect x="38" y="23" width="66" height="34" rx="17" fill="url(#rk-body-intro)" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+                <path d="M 102 23 C 118 26 130 34 139 40 C 130 46 118 54 102 57 Z" fill="url(#rk-nose-intro)" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>
+                <circle cx="80" cy="40" r="11.5" fill="url(#rk-glass-intro)" stroke="#2c3a46" stroke-width="3"/>
+                <path d="M 73 34.5 C 75.5 32.6 79 32.2 82 33.2" fill="none" stroke="rgba(255,255,255,.85)" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M 44 27.5 C 62 25 80 25.5 96 28" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2" stroke-linecap="round"/>
+              </svg></div>
+      </div>
+    </div>
+  </div>
+  <div class="intro__brand">
+    <span class="intro__word">Ракета</span>
+    <span class="intro__sub">ломбард · Москва</span>
+    <span class="intro__line"><i></i></span>
+  </div>
+  <span class="intro__hint">нажмите, чтобы войти</span>
+</div>
 
 <header class="site-head" id="siteHead">
   <div class="topline">
