@@ -187,25 +187,35 @@ html.intro-pending .intro { display: flex; position: fixed; inset: 0; background
     <div class="section-head">
     <div>
       <p class="eyebrow" data-reveal>01 — Планы</p>
-      <h2 data-reveal style="--d:.06s">Три ставки — по сумме займа</h2>
+      <h2 data-reveal style="--d:.06s">Четыре тарифа на выбор</h2>
     </div>
-    <p class="lead" data-reveal style="--d:.1s">Чем больше сумма, тем ниже процент. Тариф фиксируется в залоговом билете и не меняется до конца срока.</p>
+    <p class="lead" data-reveal style="--d:.1s">Ставка зависит от суммы и залога. Тариф фиксируется в залоговом билете и не меняется до конца срока. Первый день — без процентов.</p>
   </div>
-    <div class="plans">
-    <article class="plan" data-reveal>
+    <div class="plans"><article class="plan" data-reveal>
+      
       <h3 class="plan__name">Стандарт</h3>
-      <p class="plan__desc">Для небольших сумм и коротких сроков</p>
+      <p class="plan__desc">Небольшие суммы и короткие сроки</p>
       <div class="plan__price"><b>0,8</b><span>% в день</span></div>
       <ul>
         <li>Сумма до 30 000 ₽</li>
         <li>Срок до 30 дней</li>
         <li>Оценка и хранение — 0 ₽</li>
-        <li>Продление по договору</li>
+        <li>Первый день — без процентов</li>
       </ul>
       <a class="btn btn--ghost" href="#calc">Рассчитать</a>
-    </article>
-
-    <article class="plan plan--featured" data-reveal style="--d:.07s">
+    </article><article class="plan" data-reveal style="--d:0.06s">
+      
+      <h3 class="plan__name">Серебро</h3>
+      <p class="plan__desc">Серебро и столовые наборы</p>
+      <div class="plan__price"><b>0,7</b><span>% в день</span></div>
+      <ul>
+        <li>Сумма до 100 000 ₽</li>
+        <li>Срок до 60 дней</li>
+        <li>Оценка и хранение — 0 ₽</li>
+        <li>Первый день — без процентов</li>
+      </ul>
+      <a class="btn btn--ghost" href="#calc">Рассчитать</a>
+    </article><article class="plan plan--featured" data-reveal style="--d:0.12s">
       <span class="plan__tag">Чаще выбирают</span>
       <h3 class="plan__name">Комфорт</h3>
       <p class="plan__desc">Оптимально для золота и часов</p>
@@ -214,24 +224,22 @@ html.intro-pending .intro { display: flex; position: fixed; inset: 0; background
         <li>Сумма до 150 000 ₽</li>
         <li>Срок до 60 дней</li>
         <li>Оценка и хранение — 0 ₽</li>
-        <li>Досрочный выкуп без комиссии</li>
+        <li>Первый день — без процентов</li>
       </ul>
-      <a class="btn btn--primary" href="#calc">Рассчитать <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </article>
-
-    <article class="plan" data-reveal style="--d:.14s">
-      <h3 class="plan__name">Максимум</h3>
-      <p class="plan__desc">Для крупных залогов и коллекционных вещей</p>
+      <a class="btn btn--ghost" href="#calc">Рассчитать</a>
+    </article><article class="plan" data-reveal style="--d:0.18s">
+      
+      <h3 class="plan__name">Выгодный</h3>
+      <p class="plan__desc">Крупные залоги и коллекционные вещи</p>
       <div class="plan__price"><b>0,45</b><span>% в день</span></div>
       <ul>
         <li>Сумма от 150 000 ₽</li>
         <li>Срок до 90 дней</li>
-        <li>Персональный оценщик</li>
-        <li>Отдельная ячейка в сейфе</li>
+        <li>Оценка и хранение — 0 ₽</li>
+        <li>Первый день — без процентов</li>
       </ul>
       <a class="btn btn--ghost" href="#calc">Рассчитать</a>
-    </article>
-  </div>
+    </article></div>
   </div>
 </section>
 
@@ -242,13 +250,21 @@ html.intro-pending .intro { display: flex; position: fixed; inset: 0; background
       <h2 data-reveal style="--d:.06s">Посчитайте возврат</h2>
       <p class="lead" data-reveal style="--d:.1s">Передвиньте ползунки — покажем предварительную сумму займа и стоимость возврата через выбранный срок.</p>
       <div class="calc-aside" data-reveal style="--d:.14s">
-        <div class="calc-aside__row"><span>Ставка по договору</span><b>0,6 % в день</b></div>
+        <div class="calc-aside__row"><span>Ставка по договору</span><b id="rateOut">0,8 % в день</b></div>
+        <div class="calc-aside__row"><span>Первый день залога</span><b>0 %</b></div>
         <div class="calc-aside__row"><span>Оценка и хранение</span><b>0 ₽</b></div>
         <div class="calc-aside__row"><span>Выдача</span><b>наличными или на карту</b></div>
       </div>
     </div>
 
     <div class="calc" data-reveal style="--d:.18s">
+      <div class="field">
+        <label class="field__label" for="tariff">Тариф</label>
+        <select class="field__select" id="tariff">
+          <option value="0.8">Стандарт — 0,8 % в день · до 30 000 ₽</option><option value="0.7">Серебро — 0,7 % в день · до 100 000 ₽</option><option value="0.6">Комфорт — 0,6 % в день · до 150 000 ₽</option><option value="0.45">Выгодный — 0,45 % в день · от 150 000 ₽</option>
+        </select>
+      </div>
+
       <div class="field">
         <div class="field__top">
           <label class="field__label" for="amount">Сумма займа</label>
@@ -272,7 +288,7 @@ html.intro-pending .intro { display: flex; position: fixed; inset: 0; background
         <span class="calc__label" style="text-align:right">Переплата <b id="overOut">10 800</b> ₽</span>
         <div class="calc__sum"><span id="totalOut">70 800</span> <small>₽</small></div>
       </div>
-      <p class="calc__note" id="calcNote">Расчёт предварительный: итоговая сумма зависит от оценки изделия и фиксируется в залоговом билете. Досрочный выкуп — без комиссии, проценты считаются за фактические дни.</p>
+      <p class="calc__note" id="calcNote">Проценты начисляем со второго дня: первый день залога — бесплатно. Расчёт предварительный, итоговая сумма зависит от оценки изделия и фиксируется в залоговом билете.</p>
     </div>
   </div>
 </section>
@@ -299,9 +315,9 @@ html.intro-pending .intro { display: flex; position: fixed; inset: 0; background
       <div class="example" data-reveal style="--d:.08s">
         <div>
           <div class="example__label">Пример расчёта</div>
-          <p>Займ 50 000 ₽ на 30 дней по ставке 0,6 % в день. Проценты — 9 000 ₽, к возврату 59 000 ₽.</p>
+          <p>Займ 50 000 ₽ на 30 дней по ставке 0,6 % в день. Проценты — 8 700 ₽, к возврату 58 700 ₽. Первый день залога не считается.</p>
         </div>
-        <div class="example__sum">59 000 <small>₽</small></div>
+        <div class="example__sum">58 700 <small>₽</small></div>
       </div>
     </div>
   </div>
@@ -381,7 +397,7 @@ html.intro-pending .intro { display: flex; position: fixed; inset: 0; background
           <li><a href="o-lombarde.html#documents">Договор займа</a></li>
           <li><a href="o-lombarde.html#documents">Залоговый билет</a></li>
           <li><a href="kak-eto-rabotaet.html#storage">Условия хранения</a></li>
-          <li><a href="o-lombarde.html#privacy">Конфиденциальность</a></li>
+          <li><a href="politika.html">Политика конфиденциальности</a></li>
         </ul>
       </div>
 
@@ -395,6 +411,22 @@ html.intro-pending .intro { display: flex; position: fixed; inset: 0; background
         </ul>
       </div>
     </div>
+
+    <a class="cbr-badge" href="https://www.cbr.ru/lombard/" target="_blank" rel="noopener">
+      <span class="cbr-badge__mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="24" r="22.5" stroke="currentColor" stroke-opacity=".45"/>
+          <path d="M24 8.6 39 17.2H9L24 8.6Z" fill="currentColor"/>
+          <path d="M13.4 20.4h3.2v13.4h-3.2zM22.4 20.4h3.2v13.4h-3.2zM31.4 20.4h3.2v13.4h-3.2z" fill="currentColor"/>
+          <path d="M9.6 35.6h28.8v3.4H9.6z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="cbr-badge__text">
+        <b>Состоим в реестре ломбардов Банка России</b>
+        <span>Общество с ограниченной ответственностью Ломбард «Ракета» — запись в государственном реестре ломбардов</span>
+      </span>
+      <span class="cbr-badge__arrow"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
 
     <div class="foot__bottom">
       <span>© 2026 Ломбард «Ракета»</span>

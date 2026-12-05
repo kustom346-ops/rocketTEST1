@@ -5,9 +5,10 @@
   var head = document.getElementById("siteHead");
   if (head) {
     var onScroll = function () {
-      if (window.scrollY > 12) {
+      var y = window.scrollY;
+      if (y > 56) {
         head.classList.add("is-stuck");
-      } else {
+      } else if (y < 16) {
         head.classList.remove("is-stuck");
       }
     };
@@ -92,14 +93,21 @@
   /* ---------- loan calculator ---------- */
   var amount = document.getElementById("amount");
   var term = document.getElementById("term");
+  var tariff = document.getElementById("tariff");
+  var rateOut = document.getElementById("rateOut");
   var amountOut = document.getElementById("amountOut");
   var termOut = document.getElementById("termOut");
   var termEcho = document.getElementById("termEcho");
   var totalOut = document.getElementById("totalOut");
   var overOut = document.getElementById("overOut");
 
-  var RATE = 0.006;
+  var DEFAULT_RATE = 0.8;
   var nbsp = "\u00A0";
+
+  function currentRate() {
+    var value = tariff ? parseFloat(tariff.value) : NaN;
+    return isNaN(value) ? DEFAULT_RATE : value;
+  }
 
   function fmt(value) {
     return Math.round(value)
@@ -127,8 +135,15 @@
     if (!amount || !term) return;
     var sum = parseFloat(amount.value);
     var days = parseInt(term.value, 10);
-    var over = sum * RATE * days;
+    var rate = currentRate() / 100;
+    var paidDays = Math.max(0, days - 1);
+    var over = sum * rate * paidDays;
     var total = sum + over;
+
+    if (rateOut) {
+      rateOut.textContent =
+        currentRate().toString().replace(".", ",") + nbsp + "% в день";
+    }
 
     if (amountOut) amountOut.innerHTML = "<b>" + fmt(sum) + "</b>" + nbsp + "₽";
     if (termOut) {
@@ -145,6 +160,7 @@
   if (amount && term) {
     amount.addEventListener("input", recalc);
     term.addEventListener("input", recalc);
+    if (tariff) tariff.addEventListener("change", recalc);
     recalc();
   }
 
