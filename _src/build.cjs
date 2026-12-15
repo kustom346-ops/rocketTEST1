@@ -33,6 +33,7 @@ function mark(dot) {
 const NAV = [
   { href: "uslugi.html", label: "Что принимаем", key: "uslugi" },
   { href: "tarify.html", label: "Тарифы", key: "tarify" },
+  { href: "novosti.html", label: "Новости", key: "news" },
   { href: "kak-eto-rabotaet.html", label: "Как это работает", key: "how" },
   { href: "o-lombarde.html", label: "О ломбарде", key: "about" },
   { href: "voprosy.html", label: "Вопросы", key: "faq" },
@@ -1458,6 +1459,59 @@ ${pageHero({
 ${cta({ secondaryHref: "kontakty.html", secondaryLabel: "Контакты" })}
 `;
 
+const newsPage = `
+${pageHero({
+  crumb: "Новости",
+  eyebrow: "08 — Новости",
+  title: "Новости ломбарда",
+  lead: "Открытие офиса, режим работы и события ломбарда «Ракета».",
+  meta: [
+    ["Записей", "2"],
+    ["Обновлено", "15.12.2026"],
+    ["Телефон", PHONE]
+  ]
+})}
+
+<section class="section">
+  <div class="container">
+    <div class="news-grid">
+      <article class="news-card" id="my-otkrylis" data-reveal>
+        <figure class="news-card__media">
+          <img src="assets/img/news-open.jpg" alt="Вход в ломбард «Ракета» на Краснобогатырской, 27" width="960" height="849" loading="lazy">
+        </figure>
+        <div class="news-card__body">
+          <h2 class="news-card__title">Мы открылись!</h2>
+          <p class="news-card__meta"><span>LombardRaketa</span><span>Без рубрики</span></p>
+          <p>Приглашаем вас посетить наш ломбард по адресу: <a href="kontakty.html">Москва, Краснобогатырская, 27</a>.</p>
+        </div>
+      </article>
+
+      <article class="news-card" id="novyy-god" data-reveal style="--d:.08s">
+        <figure class="news-card__media">
+          <img src="assets/img/news-newyear.jpg" alt="Нарядная ёлка с тёплыми огнями и подарками" width="1280" height="1594" loading="lazy">
+        </figure>
+        <div class="news-card__body">
+          <h2 class="news-card__title">С наступающим Новым годом!</h2>
+          <p class="news-card__meta"><span>LombardRaketa</span><span>Режим работы</span></p>
+          <p>Уважаемые клиенты!</p>
+          <p>Поздравляем вас с наступающим Новым годом! 🎄</p>
+          <p>Пусть 2027 год принесёт достаток, уверенность и спокойствие, а все дела идут в гору. Спасибо, что выбираете нас.</p>
+          <p><strong>Обращаем внимание на режим работы в праздничные дни:</strong></p>
+          <ul class="news-card__list">
+            <li>С 31 декабря 2026 года по 10 января 2027 года — выходные дни.</li>
+            <li>В эти дни возможен приезд менеджера по предварительной записи — 6 и 8 января.</li>
+          </ul>
+          <p>Для справок и записи звоните по телефону: <a href="tel:+79039606647">+7 903 960-66-47</a></p>
+          <p>С наилучшими пожеланиями,<br>коллектив ломбарда «Ракета».</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+${cta({ secondaryHref: "kontakty.html", secondaryLabel: "Контакты" })}
+`;
+
 const PAGES = {
   "index.html": {
     title: "Ломбард «Ракета» — деньги под залог ценных вещей",
@@ -1514,6 +1568,13 @@ const PAGES = {
       "Как ломбард «Ракета» обрабатывает и защищает персональные данные: цели, правовые основания, сроки хранения, права субъекта по 152-ФЗ.",
     active: "privacy",
     content: privacyPage
+  },
+  "novosti.html": {
+    title: "Новости — Ломбард «Ракета»",
+    description:
+      "Новости ломбарда «Ракета»: открытие офиса на Краснобогатырской, 27 и режим работы в новогодние праздники.",
+    active: "news",
+    content: newsPage
   }
 };
 
