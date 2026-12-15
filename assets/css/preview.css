@@ -19,7 +19,7 @@ body {
   left: 0;
   right: 0;
   z-index: 100;
-  background: rgba(250, 246, 241, 0.82);
+  background: rgba(238, 236, 232, 0.82);
   -webkit-backdrop-filter: saturate(140%) blur(16px);
   backdrop-filter: saturate(140%) blur(16px);
   border-bottom: 1px solid transparent;
@@ -28,14 +28,14 @@ body {
 }
 
 .site-head.is-stuck {
-  background: rgba(250, 246, 241, 0.94);
+  background: rgba(238, 236, 232, 0.94);
   border-bottom-color: var(--line);
-  box-shadow: 0 18px 40px -34px rgba(58, 32, 25, 0.6);
+  box-shadow: 0 18px 40px -34px rgba(42, 45, 49, 0.6);
 }
 
 .topline {
   background: var(--ink);
-  color: rgba(250, 246, 241, 0.62);
+  color: rgba(238, 236, 232, 0.62);
   height: 38px;
   overflow: hidden;
   transition: height 0.4s var(--ease);
@@ -73,11 +73,11 @@ body {
   height: 5px;
   border-radius: 50%;
   background: var(--coral);
-  box-shadow: 0 0 0 3px rgba(214, 90, 67, 0.18);
+  box-shadow: 0 0 0 3px rgba(226, 102, 42, 0.18);
 }
 
 .topline__phone {
-  color: #fdf6f2;
+  color: #f3f2ef;
   letter-spacing: 0.12em;
   transition: color 0.3s var(--ease);
 }
@@ -332,7 +332,7 @@ body {
   overflow: hidden;
   background: radial-gradient(
       1100px 620px at 88% -12%,
-      rgba(214, 90, 67, 0.14),
+      rgba(226, 102, 42, 0.14),
       transparent 62%
     ),
     radial-gradient(
@@ -481,7 +481,7 @@ body {
   background: var(--surface);
   border: 1px solid var(--line);
   padding: 1.3rem 1.4rem 1.2rem;
-  box-shadow: 0 34px 70px -38px rgba(58, 32, 25, 0.5);
+  box-shadow: 0 34px 70px -38px rgba(42, 45, 49, 0.5);
 }
 
 .cert__head {
@@ -822,7 +822,7 @@ body {
 .field__select:focus {
   outline: none;
   border-color: var(--coral);
-  box-shadow: 0 0 0 3px rgba(214, 90, 67, 0.12);
+  box-shadow: 0 0 0 3px rgba(226, 102, 42, 0.12);
 }
 
 .field .field__label + .field__select {
@@ -870,7 +870,7 @@ input[type="range"]::-webkit-slider-thumb {
   border-radius: 50%;
   background: var(--surface);
   border: 2px solid var(--coral-btn);
-  box-shadow: 0 4px 10px -4px rgba(168, 59, 36, 0.6);
+  box-shadow: 0 4px 10px -4px rgba(196, 78, 20, 0.6);
   transition: transform 0.2s var(--ease), background 0.2s var(--ease);
 }
 
@@ -885,7 +885,7 @@ input[type="range"]::-moz-range-thumb {
   border-radius: 50%;
   background: var(--surface);
   border: 2px solid var(--coral-btn);
-  box-shadow: 0 4px 10px -4px rgba(168, 59, 36, 0.6);
+  box-shadow: 0 4px 10px -4px rgba(196, 78, 20, 0.6);
 }
 
 .field__scale {
@@ -1015,7 +1015,7 @@ input[type="range"]::-moz-range-thumb {
   background: var(--surface);
   border: 1px solid var(--line);
   padding: 1rem 1.25rem;
-  box-shadow: 0 26px 50px -32px rgba(58, 32, 25, 0.45);
+  box-shadow: 0 26px 50px -32px rgba(42, 45, 49, 0.45);
   text-align: center;
 }
 
@@ -1105,7 +1105,7 @@ input[type="range"]::-moz-range-thumb {
 
 .plan--featured {
   border-color: var(--coral);
-  box-shadow: 0 30px 70px -44px rgba(168, 59, 36, 0.6);
+  box-shadow: 0 30px 70px -44px rgba(196, 78, 20, 0.6);
 }
 
 .plan--featured::before {
@@ -1299,7 +1299,7 @@ details[open] .faq__icon::after {
   position: relative;
   overflow: hidden;
   background: var(--coral-btn);
-  color: #fdf3ee;
+  color: #f3f2ef;
 }
 
 .cta::before {
@@ -1337,12 +1337,12 @@ details[open] .faq__icon::after {
 }
 
 .cta h2 {
-  color: #fff8f4;
+  color: #f4f3f0;
   max-width: 16ch;
 }
 
 .cta h2 em {
-  color: #ffe2d6;
+  color: #e6e2db;
 }
 
 .cta__lead {
@@ -1377,7 +1377,7 @@ details[open] .faq__icon::after {
   font-family: var(--display);
   font-size: clamp(1.85rem, 2.6vw, 2.35rem);
   line-height: 1;
-  color: #fff8f4;
+  color: #f4f3f0;
   white-space: nowrap;
 }
 
@@ -1403,7 +1403,7 @@ details[open] .faq__icon::after {
 .site-footer {
   position: relative;
   background: var(--footer);
-  color: rgba(250, 246, 241, 0.62);
+  color: rgba(238, 236, 232, 0.62);
   overflow: hidden;
   padding-top: clamp(3rem, 5vw, 4.5rem);
 }
@@ -1414,11 +1414,11 @@ details[open] .faq__icon::after {
 }
 
 .site-footer .brand {
-  color: #faf6f1;
+  color: #eceae7;
 }
 
 .site-footer .brand__sub {
-  color: rgba(250, 246, 241, 0.45);
+  color: rgba(238, 236, 232, 0.45);
 }
 
 .foot__grid {
@@ -1432,7 +1432,7 @@ details[open] .faq__icon::after {
   margin: 1.3rem 0 0;
   max-width: 34ch;
   font-size: 0.82rem;
-  color: rgba(250, 246, 241, 0.55);
+  color: rgba(238, 236, 232, 0.55);
 }
 
 .foot__title {
@@ -1454,7 +1454,7 @@ details[open] .faq__icon::after {
 }
 
 .foot__list a {
-  color: rgba(250, 246, 241, 0.72);
+  color: rgba(238, 236, 232, 0.72);
   transition: color 0.3s var(--ease), padding-left 0.3s var(--ease);
 }
 
@@ -1464,7 +1464,7 @@ details[open] .faq__icon::after {
 }
 
 .foot__list--plain li {
-  color: rgba(250, 246, 241, 0.72);
+  color: rgba(238, 236, 232, 0.72);
 }
 
 .foot__bottom {
@@ -1474,12 +1474,12 @@ details[open] .faq__icon::after {
   flex-wrap: wrap;
   gap: 1rem 2rem;
   padding-block: 1.5rem 2rem;
-  border-top: 1px solid rgba(250, 246, 241, 0.12);
+  border-top: 1px solid rgba(238, 236, 232, 0.12);
   font-family: var(--mono);
   font-size: 0.56rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(250, 246, 241, 0.42);
+  color: rgba(238, 236, 232, 0.42);
 }
 
 .foot__bottom p {
@@ -2265,7 +2265,7 @@ details[open] .faq__icon::after {
 .form__field textarea:focus {
   outline: none;
   border-color: var(--coral);
-  box-shadow: 0 0 0 3px rgba(214, 90, 67, 0.12);
+  box-shadow: 0 0 0 3px rgba(226, 102, 42, 0.12);
 }
 
 .form__consent {
@@ -2402,30 +2402,6 @@ details[open] .faq__icon::after {
   }
 }
 
-/* hero media: orbit panel + appraisal slip */
-
-.hero__media {
-  padding-bottom: 0;
-}
-
-.hero__media .cert {
-  position: relative;
-  left: auto;
-  right: auto;
-  bottom: auto;
-  margin: -0.35rem 0 0 -2.25rem;
-  width: min(330px, 88%);
-  transform: rotate(-0.9deg);
-}
-
-@media (max-width: 620px) {
-  .hero__media .cert {
-    width: 100%;
-    margin: 1.5rem 0 0;
-    transform: none;
-  }
-}
-
 /* правовой текст */
 
 .legal {
@@ -2491,14 +2467,14 @@ details[open] .faq__icon::after {
   gap: 1rem;
   margin-top: 2.6rem;
   padding: 1rem 1.15rem;
-  border: 1px solid rgba(250, 246, 241, 0.16);
-  background: rgba(250, 246, 241, 0.03);
+  border: 1px solid rgba(238, 236, 232, 0.16);
+  background: rgba(238, 236, 232, 0.03);
   transition: border-color 0.4s var(--ease), background 0.4s var(--ease);
 }
 
 .cbr-badge:hover {
-  border-color: rgba(250, 246, 241, 0.34);
-  background: rgba(250, 246, 241, 0.06);
+  border-color: rgba(238, 236, 232, 0.34);
+  background: rgba(238, 236, 232, 0.06);
 }
 
 .cbr-badge__mark {
@@ -2524,13 +2500,13 @@ details[open] .faq__icon::after {
 .cbr-badge__text b {
   font-weight: 600;
   font-size: 0.82rem;
-  color: #f7efe6;
+  color: #f0efec;
 }
 
 .cbr-badge__text span {
   font-size: 0.72rem;
   line-height: 1.5;
-  color: rgba(250, 246, 241, 0.5);
+  color: rgba(238, 236, 232, 0.5);
 }
 
 .cbr-badge__arrow {

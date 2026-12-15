@@ -5,24 +5,24 @@
 
 :root {
   /* palette */
-  --paper: #faf6f1;
-  --paper-2: #f3ebe2;
-  --paper-3: #ece1d6;
-  --surface: #ffffff;
-  --ink: #17110f;
-  --ink-2: #453a35;
-  --muted: #7c6e67;
-  --coral: #d65a43;
-  --coral-btn: #c0492f;
-  --coral-deep: #a83b24;
-  --coral-ink: #b23f2a;
-  --coral-soft: #f7ded6;
-  --coral-ghost: #fdf2ed;
-  --gold: #b4915c;
-  --gold-soft: #e9dcc8;
-  --line: #e6dad0;
-  --line-2: #d3c3b6;
-  --footer: #17110f;
+  --paper: #eceae7;
+  --paper-2: #e2dfdb;
+  --paper-3: #d8d4cf;
+  --surface: #f7f6f4;
+  --ink: #2a2d31;
+  --ink-2: #474b50;
+  --muted: #7b7f85;
+  --coral: #e2662a;
+  --coral-btn: #d2551b;
+  --coral-deep: #b04410;
+  --coral-ink: #c2521c;
+  --coral-soft: #f6dccb;
+  --coral-ghost: #fbf0e8;
+  --gold: #c08a54;
+  --gold-soft: #e0d3c3;
+  --line: #d5d2cc;
+  --line-2: #c2beb6;
+  --footer: #23262a;
 
   /* type */
   --display: "Cormorant Garamond", "Playfair Display", "Times New Roman", Georgia, serif;
@@ -42,19 +42,19 @@
   --gutter: clamp(1.25rem, 4vw, 3.5rem);
   --section: clamp(4rem, 7vw, 6.6rem);
   --radius: 2px;
-  --shadow-soft: 0 30px 80px -50px rgba(58, 32, 25, 0.55);
-  --shadow-card: 0 28px 70px -40px rgba(58, 32, 25, 0.45);
+  --shadow-soft: 0 30px 80px -50px rgba(42, 45, 49, 0.5);
+  --shadow-card: 0 28px 70px -40px rgba(42, 45, 49, 0.42);
   --ease: cubic-bezier(0.22, 0.7, 0.2, 1);
 
   /* Neve theme variables */
-  --nv-primary-accent: #c0492f;
-  --nv-secondary-accent: #17110f;
-  --nv-site-bg: #faf6f1;
-  --nv-light-bg: #f3ebe2;
-  --nv-dark-bg: #17110f;
-  --nv-text-color: #453a35;
-  --nv-text-dark-bg: #faf6f1;
-  --nv-border-color: #e6dad0;
+  --nv-primary-accent: #d2551b;
+  --nv-secondary-accent: #2a2d31;
+  --nv-site-bg: #eceae7;
+  --nv-light-bg: #e2dfdb;
+  --nv-dark-bg: #23262a;
+  --nv-text-color: #474b50;
+  --nv-text-dark-bg: #eceae7;
+  --nv-border-color: #d5d2cc;
   --bodyfontfamily: "Manrope", "Inter", -apple-system, "Segoe UI", sans-serif;
   --headingsfontfamily: "Cormorant Garamond", "Times New Roman", Georgia, serif;
   --bodyfontsize: 16px;
@@ -321,14 +321,14 @@ em,
   --btn-bg: var(--coral-btn);
   --btn-fg: #fff;
   --btn-bd: var(--coral-btn);
-  box-shadow: 0 18px 36px -22px rgba(168, 59, 36, 0.9);
+  box-shadow: 0 18px 36px -22px rgba(196, 78, 20, 0.9);
 }
 
 .btn--primary:hover {
   --btn-bg: var(--coral-deep);
   --btn-bd: var(--coral-deep);
   transform: translateY(-2px);
-  box-shadow: 0 26px 44px -22px rgba(168, 59, 36, 0.8);
+  box-shadow: 0 26px 44px -22px rgba(196, 78, 20, 0.8);
 }
 
 .btn--ghost:hover {
@@ -339,20 +339,20 @@ em,
 
 .btn--light {
   --btn-bg: transparent;
-  --btn-fg: #fdf6f2;
-  --btn-bd: rgba(253, 246, 242, 0.45);
+  --btn-fg: #f3f2ef;
+  --btn-bd: rgba(243, 242, 239, 0.45);
 }
 
 .btn--light:hover {
-  --btn-bg: #fdf6f2;
+  --btn-bg: #f3f2ef;
   --btn-fg: var(--coral-deep);
-  --btn-bd: #fdf6f2;
+  --btn-bd: #f3f2ef;
 }
 
 .btn--cream {
-  --btn-bg: #fdf6f2;
+  --btn-bg: #f3f2ef;
   --btn-fg: var(--ink);
-  --btn-bd: #fdf6f2;
+  --btn-bd: #f3f2ef;
 }
 
 .btn--cream:hover {

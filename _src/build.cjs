@@ -3,17 +3,17 @@ const path = require("path");
 
 const OUT = path.resolve(__dirname, "..");
 
-const PHONE = "+7 495 123-45-45";
-const PHONE_HREF = "tel:+74951234545";
-const EMAIL = "office@raketa-lombard.ru";
-const ADDRESS = "Москва, Тверская, 18";
+const PHONE = "+7 (925) 925-41-47";
+const PHONE_HREF = "tel:+79259254147";
+const EMAIL = "info@lombardraketa.ru";
+const ADDRESS = "Москва, Краснобогатырская, 27";
 const HOURS = "Ежедневно 09:00—21:00";
 const CBR_URL = "https://www.cbr.ru/lombard/";
 const LEGAL_NAME =
   "Общество с ограниченной ответственностью Ломбард «Ракета»";
 
-const MAP_LON = "37.603177";
-const MAP_LAT = "55.766283";
+const MAP_LON = "37.704188";
+const MAP_LAT = "55.810906";
 const MAP_ZOOM = "16";
 const MAP_EMBED = `https://yandex.ru/map-widget/v1/?ll=${MAP_LON}%2C${MAP_LAT}&amp;z=${MAP_ZOOM}&amp;pt=${MAP_LON}%2C${MAP_LAT}%2Cpm2rdm`;
 const MAP_LINK = `https://yandex.ru/maps/?ll=${MAP_LON}%2C${MAP_LAT}&amp;z=${MAP_ZOOM}&amp;pt=${MAP_LON}%2C${MAP_LAT}%2Cpm2rdm`;
@@ -53,14 +53,14 @@ function header(active) {
   <div class="topline">
     <div class="container topline__in">
       <span class="topline__item"><span class="topline__dot"></span> Ломбард «Ракета» · Москва</span>
-      <span class="topline__item topline__item--place">Тверская, 18 · ежедневно 09:00—21:00</span>
+      <span class="topline__item topline__item--place">Краснобогатырская, 27 · ежедневно 09:00—21:00</span>
       <a class="topline__phone" href="${PHONE_HREF}">${PHONE}</a>
     </div>
   </div>
   <div class="headbar">
     <div class="container headbar__in">
       <a class="brand" href="index.html" aria-label="Ломбард Ракета — на главную">
-        ${mark("#faf6f1")}
+        ${mark("#eceae7")}
         <span class="brand__text"><span class="brand__name">РАКЕТА</span><span class="brand__sub">Ломбард</span></span>
       </a>
       <nav class="nav" aria-label="Основная навигация">${navLinks(active, "nav__link")}</nav>
@@ -75,7 +75,7 @@ function header(active) {
 <div class="drawer" id="drawer" aria-hidden="true">
   <div class="drawer__top">
     <a class="brand" href="index.html">
-      ${mark("#faf6f1")}
+      ${mark("#eceae7")}
       <span class="brand__text"><span class="brand__name">РАКЕТА</span><span class="brand__sub">Ломбард</span></span>
     </a>
     <button class="drawer__close" id="drawerClose" aria-label="Закрыть меню">×</button>
@@ -88,7 +88,7 @@ function header(active) {
     }).join("")}
   </nav>
   <div class="drawer__foot">
-    <p class="drawer__meta">Тверская, 18 · ежедневно 09:00—21:00</p>
+    <p class="drawer__meta">Краснобогатырская, 27 · ежедневно 09:00—21:00</p>
     <a class="drawer__phone" href="${PHONE_HREF}">${PHONE}</a>
     <a class="btn btn--primary" href="${PHONE_HREF}">Позвонить ${ARROW}</a>
   </div>
@@ -252,7 +252,7 @@ function page(opts) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${opts.title}</title>
 <meta name="description" content="${opts.description}">
-<meta name="theme-color" content="#faf6f1">
+<meta name="theme-color" content="#eceae7">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${opts.title}">
 <meta property="og:description" content="${opts.description}">
@@ -550,10 +550,10 @@ function cta(o) {
     </div>
 
     <div class="cta__card" data-reveal style="--d:.1s">
-      <p class="mono">Офис на Тверской</p>
+      <p class="mono">Офис на Краснобогатырской</p>
       <a class="cta__phone" href="${PHONE_HREF}">${PHONE}</a>
       <div class="cta__row"><span>Ежедневно, без выходных</span><span>09:00—21:00</span></div>
-      <div class="cta__row"><span>${ADDRESS}</span><span>2 мин от метро</span></div>
+      <div class="cta__row"><span>${ADDRESS}</span><span>м. Преображенская площадь · 1,95 км</span></div>
     </div>
   </div>
 </section>`;
@@ -625,29 +625,11 @@ const home = `
     </div>
 
     <div class="hero__media" data-reveal style="--d:.14s">
-      <div class="orbit-panel" role="img" aria-label="Стальная ракета облетает рыжий глянцевый шар">
+      <div class="frame">
         <span class="tick tick--tl"></span><span class="tick tick--tr"></span>
         <span class="tick tick--bl"></span><span class="tick tick--br"></span>
-        <div class="orbit" data-orbit>
-          <div class="orbit__scene">
-            <span class="orbit__glow"></span>
-            <svg class="orbit__ring orbit__ring--back" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
-              <g transform="translate(200 215) rotate(-14)">
-                <path d="M -168 0 A 168 76 0 0 1 168 0"/>
-              </g>
-            </svg>
-            <div class="orbit__sphere"></div>
-            <svg class="orbit__ring orbit__ring--front" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
-              <g transform="translate(200 215) rotate(-14)">
-                <path d="M -168 0 A 168 76 0 0 0 168 0"/>
-              </g>
-            </svg>
-            <div class="orbit__rocket">${rocketSvg("hero")}</div>
-          </div>
-        </div>
-        <div class="orbit-panel__bar">
-          <span>Ракета · орбита</span>
-          <span><b>Au</b> · <b>Ag</b></span>
+        <div class="frame__inner">
+          <img src="assets/img/hero-gold.jpg" alt="Золотые слитки, цепочка и кольцо с бриллиантом на светлом шёлке" width="1124" height="1400" fetchpriority="high">
         </div>
       </div>
 
@@ -1336,10 +1318,10 @@ ${pageHero({
   crumb: "Контакты",
   eyebrow: "07 — Контакты",
   title: "Контакты",
-  lead: "Офис в центре Москвы, ежедневно с 09:00 до 21:00. Приходите с изделием и паспортом — оценка бесплатна.",
+  lead: "Офис на Краснобогатырской, ежедневно с 09:00 до 21:00. Приходите с изделием и паспортом — оценка бесплатна.",
   meta: [
-    ["Адрес", "Тверская, 18"],
-    ["Метро", "2 минуты"],
+    ["Адрес", "Краснобогатырская, 27"],
+    ["Метро", "Преображенская площадь"],
     ["Часы", "09:00—21:00"]
   ]
 })}
@@ -1350,7 +1332,7 @@ ${pageHero({
       <dl class="contact-list">
         <div class="contact-item">
           <dt>Адрес</dt>
-          <dd>${ADDRESS}<span>вход со двора, 1 этаж</span></dd>
+          <dd>${ADDRESS}<span>район Богородское</span></dd>
         </div>
         <div class="contact-item">
           <dt>Телефон</dt>
@@ -1366,17 +1348,17 @@ ${pageHero({
         </div>
         <div class="contact-item">
           <dt>Метро</dt>
-          <dd>Тверская / Пушкинская<span>2 минуты пешком</span></dd>
+          <dd>Преображенская площадь<span>1,95 км · Бульвар Рокоссовского — 2,36 км</span></dd>
         </div>
       </dl>
     </div>
 
     <div class="map-frame" data-reveal style="--d:.06s">
       <div class="map-frame__inner">
-        <iframe src="${MAP_EMBED}" title="Ломбард «Ракета» на карте — Москва, Тверская, 18" width="640" height="420" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe src="${MAP_EMBED}" title="Ломбард «Ракета» на карте — Москва, Краснобогатырская, 27" width="640" height="420" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
       <div class="map-caption">
-        <span>Москва · Тверская, 18</span>
+        <span>Москва · Краснобогатырская, 27</span>
         <a href="${MAP_LINK}" target="_blank" rel="noopener">Открыть в Яндекс.Картах ${ARROW}</a>
       </div>
     </div>
@@ -1424,9 +1406,8 @@ ${pageHero({
       <div class="doc-col" data-reveal>
         <h3>Как добраться</h3>
         <ul class="check-list">
-          <li>Метро Тверская или Пушкинская — 2 минуты пешком</li>
-          <li>Вход со двора, первый этаж, вывеска «Ракета»</li>
-          <li>Парковка — городская, вдоль Тверской</li>
+          <li>Метро Преображенская площадь — 1,95 км, Бульвар Рокоссовского — 2,36 км</li>
+          <li>Парковка — городская, вдоль Краснобогатырской</li>
         </ul>
       </div>
       <div class="doc-col" data-reveal style="--d:.06s">
@@ -1550,7 +1531,7 @@ const PAGES = {
   "kontakty.html": {
     title: "Контакты — Ломбард «Ракета»",
     description:
-      "Офис ломбарда «Ракета» в Москве: Тверская, 18. Ежедневно 09:00—21:00. Телефон, почта, схема проезда и обратный звонок.",
+      "Офис ломбарда «Ракета» в Москве: Краснобогатырская, 27. Ежедневно 09:00—21:00. Телефон, почта, схема проезда и обратный звонок.",
     active: "contacts",
     content: contactsPage
   },
